@@ -36,9 +36,12 @@
                     <Component Id="ApplicationFiles" Guid="7d693c0b-71d8-436a-9c84-60a11dc74092">
                         <File Id="dnscryptproxy.exe" KeyPath="yes" Source="$(var.Path)\dnscrypt-proxy.exe" DiskId="1"/>
                         <File Source="$(var.Path)\LICENSE"></File>
+                        <File Source="$(var.Path)\dns-install.ps1"></File>
+                        <File Source="$(var.Path)\dns-uninstall.ps1"></File>
                         <File Source="$(var.Path)\service-install.bat"></File>
                         <File Source="$(var.Path)\service-restart.bat"></File>
                         <File Source="$(var.Path)\service-uninstall.bat"></File>
+                        <File Source="$(var.Path)\dnscrypt-proxy.toml"></File>
                         <File Source="$(var.Path)\example-dnscrypt-proxy.toml"></File>
                     </Component>
                     <Component Id="ConfigInstall" Guid="db7b691e-f7c7-4c9a-92e1-c6f21ce6430f" KeyPath="yes">

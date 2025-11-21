@@ -1,0 +1,19 @@
+##############################################
+#                                            #
+#        dnscrypt-proxy configuration        #
+#        nerdsec edition                     #
+#                                            #
+##############################################
+
+## This is an example configuration file.
+## You should adjust it to your needs, and save it as "dnscrypt-proxy.toml"
+##
+## Online documentation is available here: https://dnscrypt.info/doc
+
+server_names = ['nerdsec']
+bootstrap_resolvers = ['9.9.9.11:53', '8.8.8.8:53']
+listen_addresses = ['0.0.0.0:53']
+[static]
+
+[static.nerdsec]
+stamp = 'sdns://AgEAAAAAAAAAAAAOZG5zLm5lcmRzZWMuaW8TLzFmYjk5NmRhL2Rucy1xdWVyeQ'
